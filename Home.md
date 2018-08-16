@@ -10,8 +10,9 @@ Healing when a player is lying in bed, And show fancy floating text.
     
   
 ## Features  
-- [x] Always sleep support  
-- [x] Disable the auto wake up from sleep  
+- [x] Bed : Always sleep support  
+- [x] Bed : Disable the auto wake up from sleep  
+- [x] Show floating text when player lying and enable heal-bed 
 - [x] Support configurable things  
 - [x] Check that the plugin is not latest version  
   - [x] If not latest version, show latest release download url  
@@ -19,7 +20,10 @@ Healing when a player is lying in bed, And show fancy floating text.
 ## Configurable things  
 - [x] Configure the heal dlay (default "5")
   - [x] in `config.yml` file  
-- [x] Configure the heal amount (default "1"")
+- [x] Configure the heal amount (default "1")
   - [x] in `config.yml` file  
+- [x] Configure the floating text format
+  - [x] in `format.txt` file  
+  - [x] `REPLACEMENTS` description in `replacement.md`
 - [x] Configure the whether the update is check (default "false")
   - [x] in `config.yml` file  
