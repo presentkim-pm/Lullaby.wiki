@@ -24,6 +24,6 @@ Healing when a player is lying in bed, And show fancy floating text.
   - [x] in `config.yml` file  
 - [x] Configure the floating text format
   - [x] in `format.txt` file  
-  - [x] `REPLACEMENTS` description in `replacement.md`
+  - [x] `REPLACEMENTS` description in [`replacement.md`](https://github.com/PresentKim/Lullaby-PMMP/blob/master/resources/replacement.md)
 - [x] Configure the whether the update is check (default "false")
   - [x] in `config.yml` file  
