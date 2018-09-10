@@ -1,4 +1,4 @@
-# <img src="https://github.com/PresentKim/Lullaby-PMMP/blob/master/assets/icon/index.svg" height="50" width="50"> Lullaby
+# <img src="https://rawgit.com/PresentKim/SVG-files/master/plugin-icons/lullaby.svg" height="50" width="50"> Lullaby
 __A plugin for [PMMP](https://pmmp.io) :: Healing when a player is lying in bed!__  
   
 [![license](https://img.shields.io/github/license/PresentKim/Lullaby-PMMP.svg?label=License)](../blob/master/LICENSE)
